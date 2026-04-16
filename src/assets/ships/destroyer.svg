@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder Destroyer silhouette - top-down -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 44" width="120" height="44">
+  <defs>
+    <linearGradient id="hull" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#6fd3ff"/>
+      <stop offset="1" stop-color="#2d6a93"/>
+    </linearGradient>
+  </defs>
+  <polygon fill="url(#hull)" points="0,10 90,10 115,22 90,34 0,34"/>
+  <rect x="28" y="14" width="54" height="16" fill="#1e2a39"/>
+  <circle cx="50" cy="22" r="4" fill="#0f1822"/>
+  <circle cx="70" cy="22" r="4" fill="#0f1822"/>
+</svg>

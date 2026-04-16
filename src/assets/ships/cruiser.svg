@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder Cruiser silhouette - top-down -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 52" width="150" height="52">
+  <defs>
+    <linearGradient id="hull" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#c6d2e0"/>
+      <stop offset="1" stop-color="#5e6d7f"/>
+    </linearGradient>
+  </defs>
+  <polygon fill="url(#hull)" points="0,12 120,12 145,26 120,40 0,40"/>
+  <rect x="30" y="17" width="70" height="18" fill="#1f2b3a"/>
+  <circle cx="50" cy="26" r="5" fill="#0f1822"/>
+  <circle cx="75" cy="26" r="5" fill="#0f1822"/>
+  <circle cx="100" cy="26" r="5" fill="#0f1822"/>
+</svg>

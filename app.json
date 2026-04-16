@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "WoW Mobile",
+    "slug": "wow-mobile",
+    "version": "0.1.0",
+    "orientation": "landscape",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a1929",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wow.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a1929"
+      },
+      "package": "com.wow.mobile"
+    }
+  }
+}
